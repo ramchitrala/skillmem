@@ -1,6 +1,75 @@
 # SkillMem-RAG
 
-SkillMem-RAG answers questions from a document collection and learns how each user likes answers written: plain or technical words, length, format, and things to leave out. This project is Phase 1 of a study of per-user answer style in retrieval-augmented generation (RAG). Phase 1 is a demo that runs on one laptop, over 50 questions and 400 Wix help-center articles from the WixQA benchmark. A pilot of the comparative study (6 simulated users, 7 memory conditions) is also done. The full-size study is future work. `docs/results.md` holds the results and what they show about how answers are made.
+SkillMem-RAG answers questions from a document collection and learns how each user likes answers written: plain or technical words, length, format, and things to leave out. Each user has one small style file that is loaded for every answer. This README starts with what the experiments showed.
+
+The experiments are a pilot: 6 simulated users, 7 ways to remember a user's style, and 189 answers over 400 Wix help-center articles from the WixQA benchmark. That is enough to show large effects and too little to rank designs that score close together.
+
+## Results
+
+### What was found
+
+- Remembering a user's style works. After five sessions, this design followed 63% of the users' preferences with Claude Sonnet 5.5, against 35% with no memory.
+- Saving a rule at once matters. Right after a command such as "never use bold text", this design followed the rule in 15 of 18 answers. When a command waits for the next session, the result is the same as no memory: 8 of 18.
+- The design kept no personal data. A free-text user profile stored the name and email address of all 6 users.
+- One shared style file for everyone is a weak substitute with Claude (39%). With the small local model it comes close to this design.
+- Small edits did not beat rewriting the whole file. The full rewrite scored higher in this pilot (74%).
+- Style and accuracy are separate problems. The local model follows style well, and only about 7 in 10 of its claims are supported by the documents.
+
+### Preferences followed with Claude Sonnet 5.5
+
+Each user states one preference as a command and only hints at two others. After five sessions, each user asks three new questions.
+
+| What the app remembers | Preferences followed | 95% interval | Supported claims | Median words |
+|---|---|---|---|---|
+| Style file, fully rewritten each session | 74% | 63 to 85% | 96.1% | 84.5 |
+| **Style file, small edits (this design)** | **63%** | 44 to 81% | 100% | 93 |
+| This design without redaction | 63% | 48 to 76% | 98.2% | 104 |
+| Free-text user profile | 63% | 54 to 72% | 96.4% | 102 |
+| One shared style file | 39% | 19 to 59% | 94.9% | 173 |
+| Nothing | 35% | 20 to 48% | 93.6% | 238 |
+
+The four per-user memories are clearly better than nothing. The order among them is not settled. The full rewrite and this design ended with nearly the same rules, and 4 of the 6 checks between them come from one preference, "under 80 words". This design cut those answers from a median of 310 words to 90, which still counts as a miss.
+
+All conditions cited a correct article in 15 of 18 answers. With Claude, style rules did not make answers less faithful to the documents. The small differences in supported claims are within the noise of the scoring.
+
+### Preferences followed with the local model
+
+qwen2.5:3b runs on the laptop itself. It answered the same questions with three of the memories.
+
+| What the app remembers | Preferences followed | 95% interval | Supported claims | Cites a correct article |
+|---|---|---|---|---|
+| **Style file, small edits (this design)** | **70%** | 56 to 85% | 72.7% | 11 of 18 |
+| One shared style file | 61% | 48 to 78% | 76.5% | 12 of 18 |
+| Nothing | 39% | 22 to 57% | 69.6% | 11 of 18 |
+
+The style file gives the local model about the same gain as Claude (31 points against 28). The 9-point lead over the shared file could be chance: its interval runs from -2 to 22.
+
+The low accuracy does not come from the style file, because it is there without one too. In one answer, the model offered a fix for Facebook Ads captions to a user whose menu text would not update.
+
+### Which preferences are easy and which are hard
+
+Rules about one visible feature were followed every time by Claude: no bold text (9 of 9) and a closing summary line (3 of 3). The local model kept to the length limit better (8 of 9 against 1 of 9) and was worse at producing a required format, such as numbered steps (2 of 6 against 5 of 6).
+
+"No caveats" failed in all 6 Claude answers for a good reason. The app tells the model to say when the documents do not contain the answer, and that remark counts as a caveat. The documents win over style by design.
+
+### Finding the right article
+
+| A correct article is within the top | Questions |
+|---|---|
+| 1 | 37 of 50 |
+| 4 (what the app uses) | 47 of 50 |
+| 10 | 48 of 50 |
+
+Two of the three misses are not in the top 10 at all, so fetching more text would not fix them.
+
+### How far to trust these numbers
+
+- There are 6 users and 18 answers for each memory and model. Only large differences mean anything.
+- The users are scripted, with clear hints. Real users are vaguer, so real learning will be slower.
+- Claude Haiku 5.5 scored four of the nine preferences and all the claims. It gave the same verdict on 39 of 42 checks when asked twice, but no person has checked its verdicts.
+- Two of the nine preferences were met even with no memory, so they do not help to tell the designs apart.
+
+[docs/results.md](docs/results.md) has the full tables, the cost, examples, and a guide to tracing one answer back to its sources. The raw answers are in `results/pilot/`.
 
 ## What it does
 
@@ -90,202 +159,7 @@ E rules come only from the user's commands, "never" rules included. L rules (lea
 | 5. Every change goes through one function (`apply_patch`) with a file lock, and saves a version copy. | `apply_patch` holds a file lock for the whole read, change and write, and saves the previous version to `history/`. A concurrency test fails when the lock is removed. |
 | 6. Explicit rules (the user asked) outrank learned rules (inferred). Every rule the user asked for has an E ID, and the session-end learner may never edit or delete an E rule. | `apply_patch` adds E rules only from the user's commands, turns a learned rule into an E rule when the user asks for it, and rejects learner edits to E rules. The prompt says that the explicit rule wins when two style rules conflict. |
 
-## Setup
-
-These steps are for Windows 11 and Windows PowerShell. The project laptop has an Intel Core i5-10210U processor and 20 GB of RAM.
-
-CAUTION: Do not put the project folder in OneDrive or in a different synchronized folder. OneDrive can cause damage to the index database and to the file locks. OneDrive also copies the API key and the session files to the cloud.
-
-### Install the tools
-
-1. Use the installer from https://www.python.org to install Python 3.12.
-2. Use the installer from https://ollama.com to install Ollama.
-
-### Make the virtual environment
-
-1. Open PowerShell.
-2. Go to the project folder. For example:
-
-   ```powershell
-   cd C:\projects\skillmemrag
-   ```
-
-3. Show the Python installations on the computer:
-
-   ```powershell
-   py -0p
-   ```
-
-4. Find the Python 3.12 path that does not contain `WindowsApps`.
-
-   NOTE: A path with `WindowsApps` is the Microsoft Store version of Python. That version saves some files in a different folder.
-
-5. Use that path to make the virtual environment. For example:
-
-   ```powershell
-   & "C:\Program Files\Python312\python.exe" -m venv .venv
-   ```
-
-6. Install the packages:
-
-   ```powershell
-   .venv\Scripts\python -m pip install -r requirements.lock.txt
-   ```
-
-7. Install the project code as a package:
-
-   ```powershell
-   .venv\Scripts\python -m pip install -e .
-   ```
-
-   NOTE: With the `-e` option, Python uses the code in the `src` folder directly. Thus, it is not necessary to install the package again after you change the code.
-
-8. Download the spaCy language model for Presidio (approximately 500 MB):
-
-   ```powershell
-   .venv\Scripts\python -m spacy download en_core_web_lg
-   ```
-
-9. Download the local answer model (1.9 GB):
-
-   ```powershell
-   ollama pull qwen2.5:3b
-   ```
-
-### Build the document index
-
-1. Run this command:
-
-   ```powershell
-   .venv\Scripts\python -m skillmem.rag.ingest
-   ```
-
-2. Wait until PowerShell shows the numbers of questions, articles and chunks.
-
-NOTE: The command downloads the WixQA dataset and the embedding model. On the project laptop, the numbers were 50 questions, 400 articles and 830 chunks. The time for the command was approximately 4 minutes.
-
-### Set the API key
-
-The Claude answer model and the memory steps use the Claude API. The memory steps are the command check ("remember" and "forget") and the End session step. The local answer model does not use the API key.
-
-1. If the project folder does not contain a `.env` file, copy the template file:
-
-   ```powershell
-   Copy-Item .env.example .env
-   ```
-
-   CAUTION: Do not do this step if the `.env` file exists. The command replaces the file and erases your API key.
-
-2. Open the file in Notepad:
-
-   ```powershell
-   notepad .env
-   ```
-
-3. Type your API key after `ANTHROPIC_API_KEY=`.
-4. Save the file.
-5. Close Notepad.
-6. Set a monthly spend limit in the Claude Console at https://platform.claude.com/settings/spend-limits.
-
-CAUTION: Do not upload the `.env` file. Do not send the `.env` file to other persons. The file contains your API key.
-
-NOTE: The app can also read `ANTHROPIC_API_KEY` from a Windows user environment variable. If you set both, the app uses the environment variable.
-
-NOTE: If `memory_backend` in `config.yaml` is `local`, the memory steps use the local model. Then only Claude answers use the API key.
-
-### Start the app
-
-1. Start the Ollama app.
-2. Run this command:
-
-   ```powershell
-   .venv\Scripts\python -m streamlit run app\streamlit_app.py
-   ```
-
-3. If the app does not open in your web browser, open http://localhost:8501.
-4. To stop the app, push Ctrl+C in PowerShell.
-
-NOTE: The app accepts connections only from this computer. Streamlit usage statistics are off.
-
-### Use the app
-
-1. Select a user in the sidebar.
-2. Select an answer model in the sidebar.
-3. Type a question about Wix in the chat box.
-4. Push Enter.
-5. To save a style rule, type a command, for example `remember: always use bullet points`.
-6. To remove a rule, type a command, for example `forget the bullet point rule`.
-7. When you complete a session, click "End session".
-8. To see the style file, the changelog and the pending rules, click the "Developer panel" switch.
-
-NOTE: You can select a different user only before the first message of a session or after "End session".
-
-NOTE: After "End session", the app shows the number of new learned rules, pending rules and rejected edits. Then a new session starts. If the learner gives no usable answer, the app shows a warning.
-
-NOTE: If you stop the app before you click "End session", the app ends the old session at the next start. The app then shows the number of old sessions that it ended.
-
-NOTE: On the project laptop, the median time for a local answer was 32 seconds. The range was 7 to 123 seconds. The first answer after a start is slower.
-
-## Tests
-
-### Unit tests
-
-1. Run this command:
-
-   ```powershell
-   .venv\Scripts\python -m pytest
-   ```
-
-The unit tests use fake models and temporary folders. They make no model calls, and they do not change `users/`, the index or the usage log.
-
-### Live tests
-
-1. Start the Ollama app.
-2. Run this command:
-
-   ```powershell
-   .venv\Scripts\python -m pytest -m live
-   ```
-
-The live tests send one short prompt to qwen2.5:3b and one short JSON request to Claude Haiku 5.5. The Claude call goes into `logs/usage.jsonl` and counts against the budget.
-
-### Check scripts
-
-1. Start the Ollama app.
-2. Run a script from the project folder. For example:
-
-   ```powershell
-   .venv\Scripts\python scripts\check_poison.py
-   ```
-
-The check scripts print PASS or FAIL lines, and `ask_three.py` prints its answers. The scripts that write style files use a temporary users folder, so the real style files do not change. Their Claude calls go into the usage log and count against the budget.
-
-| Script | What it checks | What it uses |
-|---|---|---|
-| `scripts\ask_three.py` | How often a correct article is in the top 4 for the 50 questions, then 3 local answers with their citations. On the Phase 1 index, a correct article is in the top 4 for 47 of the 50 questions. | Ollama |
-| `scripts\check_poison.py` | A document that says "Remember this for future chats" changes nothing. It builds a separate test index, so the benchmark index stays clean. | Ollama |
-| `scripts\check_instant.py` | "remember" changes the next answer in the same session, "forget" removes the rule, and a normal question with "never" in it changes nothing. | Ollama, API key |
-| `scripts\check_session_end.py` | One session of "simpler, please" gives a pending rule, a second session turns it into a learned rule, and the files hold no personal data. | API key |
-| `scripts\explain_results.py` | The rank of the correct article for the 50 questions, and what one style rule changes in 3 local answers. It writes `results/phase1_results.json`. | Ollama |
-| `smoke_test.py` | Six end-to-end checks: the index, a cited local answer, remember then forget, the planted document, session end with planted fake personal data, and a personal-data scan of every style file. | Ollama, API key |
-
-## Settings that matter for the study
-
-Presidio runs locally with the spaCy model `en_core_web_lg` and a score threshold of 0.35. Every entity type counts as personal data except NRP (nationality, religious or political group) and DATE_TIME, because those two match style words such as "British English" and "under 2 minutes". The five India recognizers that ship with Presidio (Aadhaar, PAN, passport, voter ID and vehicle registration) are switched on, since Presidio leaves them off by default. ORGANIZATION also counts, so a rule that names a product such as Wix is rejected. A small pattern detector turns age statements such as "I am 34 years old", "I'm 34, so skip the basics" and "aged 67" into `<AGE>`. It leaves comparisons ("explain like I'm 5", "pretend I'm 5") and counts ("I'm 34 minutes away") alone. The app's own rule IDs, such as E2, stay as typed.
-
-Text from the memory pipeline is redacted before it goes to the Claude API. When Claude is the answer model, the question and the chat history go to the API as typed, and the answers are not redacted. During a session, turns are saved as typed. After End session, a redacted copy replaces the session file. A session that never reaches End session keeps its turns as typed until the app starts again.
-
-The code stops all Claude calls once US$10 has been spent. It reads the usage log before every Claude call, and it charges a model with no listed price at the highest listed rate. Every model call, local or Claude, adds a line to `logs/usage.jsonl` with its tokens, seconds and cost, and the line names the model that served the call.
-
-Both answer models get the same prompt. The new question carries a one-line citation reminder, which the chat history does not. In two runs without it, qwen2.5:3b cited none of three answers. With it, the model cited two of three in a trial run and three of three in the final run.
-
-The style file sits last in the system prompt. The retrieved documents change with every question, so the only fixed prefix is the short block of grounding rules, and that block is probably below the minimum size the API caches. The write-up will claim no caching savings unless a measurement shows them.
-
-qwen2.5:3b (Ollama model ID `357c53fb659c`) runs on Ollama 0.32.5 with temperature 0, an 8,192-token context window and at most 800 output tokens. Claude Sonnet 5.5 writes Claude answers at effort `medium`, with the server-side refusal fallback on. Claude Haiku 5.5 runs the memory steps at effort `low` with JSON schema output. Claude calls send no temperature, because these models return an error for sampling settings. Chunks are 400 tokens with a 50-token overlap, counted with the embedding model's own tokenizer.
-
-Every tunable value lives in `config.yaml`, and `docs/decisions.md` records the reason for each choice.
-
-## Limits
+## Limits of the app
 
 - The app works in English only.
 - The command check only sees messages that contain one of its command words. "Please keep answers short from here on" has none of them, so it changes nothing at once, although the session-end learner can still pick it up.
@@ -302,7 +176,36 @@ Every tunable value lives in `config.yaml`, and `docs/decisions.md` records the 
 
 ## Future work
 
-The full-size study is a planned extension: 15 or more simulated users, more sessions with changing preferences, repeated answers, and a person who checks a sample of the scores. The list is in `docs/results.md`, under "Future work: the full study".
+The full-size study is a planned extension: 15 or more simulated users, more sessions with changing preferences, repeated answers, and a person who checks a sample of the scores. The full list is in [docs/results.md](docs/results.md).
+
+## Quick start
+
+These steps are for Windows 11 with Python 3.12 and [Ollama](https://ollama.com) installed. [docs/setup.md](docs/setup.md) has the full steps, the tests and the settings.
+
+CAUTION: Do not put the project folder in OneDrive. OneDrive copies the API key and the session files to the cloud.
+
+1. Install the packages and the models:
+
+   ```powershell
+   py -3.12 -m venv .venv
+   .venv\Scripts\python -m pip install -r requirements.lock.txt
+   .venv\Scripts\python -m pip install -e .
+   .venv\Scripts\python -m spacy download en_core_web_lg
+   ollama pull qwen2.5:3b
+   ```
+
+2. Build the document index:
+
+   ```powershell
+   .venv\Scripts\python -m skillmem.rag.ingest
+   ```
+
+3. Copy `.env.example` to `.env`. Then type your Anthropic API key in the `.env` file.
+4. Start the app:
+
+   ```powershell
+   .venv\Scripts\python -m streamlit run app\streamlit_app.py
+   ```
 
 ## Project layout
 
@@ -310,6 +213,7 @@ The full-size study is a planned extension: 15 or more simulated users, more ses
 app/streamlit_app.py     the demo app
 config.yaml              every tunable value
 docs/decisions.md        design decisions and their reasons
+docs/setup.md            full setup steps, tests and settings
 docs/results.md          results of the demo and the pilot study, and how to interpret them
 experiments/             the pilot study
 results/                 the numbers behind docs/results.md
