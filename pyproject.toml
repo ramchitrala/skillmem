@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillmem"
+version = "0.1.0"
+description = "Document question answering that learns how each user likes answers."
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"skillmem.memory" = ["prompts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: calls Ollama or the paid Claude API"]
+# Live tests cost money or need Ollama running, so a plain `pytest` skips them.
+addopts = "-m 'not live'"

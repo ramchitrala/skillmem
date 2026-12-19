@@ -1,0 +1,68 @@
+# Every tunable value of the project lives here, so an experiment changes one file.
+# docs/decisions.md explains why each value was chosen.
+
+paths:
+  data_dir: data
+  index_dir: data/index
+  users_dir: users
+  logs_dir: logs
+
+models:
+  local: qwen2.5:3b
+  claude_answer: claude-sonnet-5-5
+  memory: claude-haiku-5-5
+  memory_backend: claude          # claude | local
+
+claude:
+  answer_effort: medium
+  memory_effort: low
+  answer_max_tokens: 16000
+  memory_max_tokens: 4096
+  answer_fallbacks: default       # server-side refusal fallback for Sonnet 5.5
+
+ollama:
+  host: "http://localhost:11434"
+  num_ctx: 8192                   # the default window is too small for 4 chunks plus history
+  temperature: 0                  # repeatable answers for the study
+  answer_max_tokens: 800
+
+embedding:
+  model: BAAI/bge-small-en-v1.5
+  query_prefix: "Represent this sentence for searching relevant passages: "
+
+chunking:
+  chunk_tokens: 400               # bge-small reads at most 512 tokens
+  overlap_tokens: 50
+
+retrieval:
+  top_k: 4
+  collection: wixqa_day1
+
+dataset:
+  name: Wix/WixQA
+  qa_config: wixqa_expertwritten
+  kb_config: wix_kb_corpus
+  n_questions: 50
+  n_articles: 400
+  seed: 13
+
+style:
+  max_rules: 20
+  max_body_chars: 1500
+  max_rule_chars: 200
+  pending_expiry_sessions: 5
+
+chat:
+  history_messages: 6
+
+privacy:
+  score_threshold: 0.35
+  ignore_entities: [NRP, DATE_TIME]   # they match style words such as "British English"
+
+budget:
+  cap_usd: 10.0
+  prices_usd_per_mtok:
+    claude-haiku-5-5: {input: 0.10, output: 0.50}
+    claude-sonnet-5-5: {input: 2.00, output: 10.00}
+
+users: [user-a, user-b, user-c]

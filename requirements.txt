@@ -1,0 +1,12 @@
+anthropic
+ollama
+sentence-transformers
+chromadb
+presidio-analyzer
+presidio-anonymizer
+streamlit
+datasets
+pyyaml
+python-dotenv
+filelock
+pytest

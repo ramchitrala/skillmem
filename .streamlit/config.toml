@@ -1,0 +1,40 @@
+# A plain theme in the style of Apple's interface design: the system font,
+# neutral surfaces and one blue accent. Light and dark follow the viewer's
+# system setting. Streamlit's own default theme uses warm red and beige
+# tones, so every main color is set here.
+
+[theme]
+font = "system-ui, -apple-system, Segoe UI, sans-serif"
+headingFont = "system-ui, -apple-system, Segoe UI, sans-serif"
+baseRadius = "0.75rem"
+
+[theme.light]
+primaryColor = "#0071E3"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F5F7"
+textColor = "#1D1D1F"
+linkColor = "#0066CC"
+borderColor = "#D2D2D7"
+
+[theme.dark]
+primaryColor = "#2997FF"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#1C1C1E"
+textColor = "#F5F5F7"
+linkColor = "#2997FF"
+borderColor = "#38383A"
+
+[client]
+# Hide the "Deploy" button and developer menu. This app is private and local.
+toolbarMode = "minimal"
+
+[browser]
+# Streamlit sends usage statistics by default. Nothing leaves the laptop
+# that the study does not need.
+gatherUsageStats = false
+
+[server]
+showEmailPrompt = false
+# Only this laptop can open the app. Without this, Streamlit listens on every
+# network connection, so other devices on the same Wi-Fi could open it.
+address = "localhost"

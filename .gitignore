@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Local data: datasets, index, style files, session files, usage log
+data/
+users/
+logs/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Windows
+Thumbs.db
+desktop.ini

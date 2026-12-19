@@ -1,0 +1,514 @@
+{
+ "retrieval_summary": {
+  "hit_at_1": 37,
+  "hit_at_2": 43,
+  "hit_at_4": 47,
+  "hit_at_10": 48,
+  "questions": 50,
+  "mrr_at_10": 0.826,
+  "median_top_score_found": 0.794,
+  "median_score_gap_1_to_4_found": 0.05,
+  "median_top_score_missed": 0.739,
+  "median_score_gap_1_to_4_missed": 0.018
+ },
+ "retrieval": [
+  {
+   "question": "Im encountering an error with Wix Payments regarding region or currency.",
+   "rank": 1,
+   "top_score": 0.805,
+   "top_title": "Troubleshooting Issues for Accepting Payments",
+   "score_gap_1_to_4": 0.032
+  },
+  {
+   "question": "Im having trouble finding the payments section in my Wix dashboard to refund a recurring payment made through Wix Payments.",
+   "rank": 3,
+   "top_score": 0.812,
+   "top_title": "Refunding Your Customers with Third Party Payment Providers",
+   "score_gap_1_to_4": 0.029
+  },
+  {
+   "question": "I want to completely remove the login bar and anything associated with it from my site.",
+   "rank": 1,
+   "top_score": 0.672,
+   "top_title": "Site Members: Deleting Your Members Area",
+   "score_gap_1_to_4": 0.011
+  },
+  {
+   "question": "Im having a glitch on my site where the text on one of my menu items wont update.",
+   "rank": null,
+   "top_score": 0.692,
+   "top_title": "Facebook Ads: Issues Syncing Your Products or Ad Caption With the Live Ad",
+   "score_gap_1_to_4": 0.008
+  },
+  {
+   "question": "I need help processing a refund for a recurring payment made by one of my customers through Wix Payments.",
+   "rank": 2,
+   "top_score": 0.849,
+   "top_title": "Refunding Your Customers with Third Party Payment Providers",
+   "score_gap_1_to_4": 0.042
+  },
+  {
+   "question": "How can I edit a published website?",
+   "rank": 1,
+   "top_score": 0.766,
+   "top_title": "Wix Editor: Getting Started with the Wix Editor",
+   "score_gap_1_to_4": 0.04
+  },
+  {
+   "question": "I would like to know the cost of 1 business starter Google Workspace email.",
+   "rank": 1,
+   "top_score": 0.814,
+   "top_title": "Google Workspace: Purchasing and Setting up a Business Email",
+   "score_gap_1_to_4": 0.065
+  },
+  {
+   "question": "I am unable to open the Wix Editor on Google Chrome, even in incognito mode. This issue persists across different devices.",
+   "rank": 1,
+   "top_score": 0.84,
+   "top_title": "Unable to Open the Wix Editor",
+   "score_gap_1_to_4": 0.125
+  },
+  {
+   "question": "I want to change the header background to black when scrolling in Wix Editor.",
+   "rank": 4,
+   "top_score": 0.827,
+   "top_title": "Wix Mobile Apps: Customizing Your App's Design",
+   "score_gap_1_to_4": 0.067
+  },
+  {
+   "question": "I would like to know how to set up a policy agreement checkbox during checkout in Wix Stores.",
+   "rank": 1,
+   "top_score": 0.742,
+   "top_title": "Customizing the Checkout Page",
+   "score_gap_1_to_4": 0.017
+  },
+  {
+   "question": "I would like to change the text size.",
+   "rank": 1,
+   "top_score": 0.781,
+   "top_title": "Wix Editor: Customizing Your Text",
+   "score_gap_1_to_4": 0.055
+  },
+  {
+   "question": "I want to customize the email template for my thank you emails in automations.",
+   "rank": 1,
+   "top_score": 0.791,
+   "top_title": "The New Automation Builder: Customizing Automated Emails",
+   "score_gap_1_to_4": 0.046
+  },
+  {
+   "question": "I need to grant a developer access to our Wix site to integrate the Beam payment method. Im unsure about the specific permissions I should grant to ensure the sites safety.",
+   "rank": 7,
+   "top_score": 0.75,
+   "top_title": "Wix Mobile Apps: Setting Viewing Permissions for Your Members",
+   "score_gap_1_to_4": 0.018
+  },
+  {
+   "question": "I received a manual payment from the pay button and I am unable to see the payment history.",
+   "rank": 1,
+   "top_score": 0.718,
+   "top_title": "Getting an Overview of Your Payments",
+   "score_gap_1_to_4": 0.042
+  },
+  {
+   "question": "I need help with setting up two different emails on my website. One for receiving order invoices and the other for general inquiries. Im specifically looking for guidance on how to set the email address for order confirmations in the Business Info section of my sites settings.",
+   "rank": 2,
+   "top_score": 0.728,
+   "top_title": "Google Workspace: Purchasing and Setting up a Business Email",
+   "score_gap_1_to_4": 0.015
+  },
+  {
+   "question": "I want to know if theres a way to hide a page on my website but still send a link for people to access it.",
+   "rank": 1,
+   "top_score": 0.74,
+   "top_title": "Wix Editor: Hiding and Unhiding a Page From Your Site Menu",
+   "score_gap_1_to_4": 0.057
+  },
+  {
+   "question": "I would like to download the reports of my website visits from December 15 to January 15.",
+   "rank": 1,
+   "top_score": 0.67,
+   "top_title": "Wix Analytics: Downloading & Subscribing to Wix Analytics Reports",
+   "score_gap_1_to_4": 0.053
+  },
+  {
+   "question": "Im having trouble resizing the gallery widget in the desktop editor.",
+   "rank": 2,
+   "top_score": 0.795,
+   "top_title": "Wix Pro Gallery: Troubleshooting Issues on Mobile",
+   "score_gap_1_to_4": 0.039
+  },
+  {
+   "question": "I am trying to verify my domain with Google Workspace. I need to add a TXT record to my domains DNS settings. I have confirmed that my domain is connected to Wix via pointing. What to do now?",
+   "rank": 1,
+   "top_score": 0.926,
+   "top_title": "Google Workspace: Manually Verifying Your Domain with Google",
+   "score_gap_1_to_4": 0.158
+  },
+  {
+   "question": "The picture on my mobile site is dark. Its a standalone image that was carried over from my desktop site. I need guidance on adjusting the image settings for my mobile site.",
+   "rank": 1,
+   "top_score": 0.723,
+   "top_title": "Wix Editor: Adding and Customizing Images on Your Mobile Site",
+   "score_gap_1_to_4": 0.029
+  },
+  {
+   "question": "I need to update the og:image for my entire site to ensure the correct image appears when the link is posted on social media. I also want to know if this will affect the image when the link is posted in an email or on Instagram.",
+   "rank": 1,
+   "top_score": 0.828,
+   "top_title": "Wix Editor: Changing Your Og:Image",
+   "score_gap_1_to_4": 0.13
+  },
+  {
+   "question": "Im having trouble resizing the image and adding text to a new section I added to my site on Wix editor.",
+   "rank": 3,
+   "top_score": 0.815,
+   "top_title": "Email Marketing: Adding Elements to Your Campaign",
+   "score_gap_1_to_4": 0.049
+  },
+  {
+   "question": "Im having trouble adding content to a repeater in the Wix Editor. I need assistance with this issue.",
+   "rank": 1,
+   "top_score": 0.86,
+   "top_title": "Wix Editor: Adding and Managing Repeaters (Lists & Grids)",
+   "score_gap_1_to_4": 0.07
+  },
+  {
+   "question": "I want to know if the Wix store function work for selling services instead of just physical goods",
+   "rank": 1,
+   "top_score": 0.794,
+   "top_title": "Wix Stores: About Wix Stores",
+   "score_gap_1_to_4": 0.043
+  },
+  {
+   "question": "Im having trouble applying a 50% off coupon in Wix Stores. Its not applying the discount, and I need assistance with this issue.",
+   "rank": 1,
+   "top_score": 0.815,
+   "top_title": "Wix Stores Troubleshooting: Customer are Unable to Apply Coupon",
+   "score_gap_1_to_4": 0.106
+  },
+  {
+   "question": "How does the pricing for Google Ads work?",
+   "rank": 1,
+   "top_score": 0.779,
+   "top_title": "Google Ads with Wix: FAQs About Your Monthly Subscription, Daily Spend, and Ad Credits",
+   "score_gap_1_to_4": 0.02
+  },
+  {
+   "question": "How long will it take for my products to show up in a Wix Google Ads campaign?",
+   "rank": 1,
+   "top_score": 0.803,
+   "top_title": "Google Ads with Wix: About Google Ads Performance Max Shopping Campaigns",
+   "score_gap_1_to_4": 0.055
+  },
+  {
+   "question": "Im encountering an issue with my payment settings on my unpublished website. The error message says that payouts are on hold.",
+   "rank": 2,
+   "top_score": 0.723,
+   "top_title": "Troubleshooting Issues for Accepting Payments",
+   "score_gap_1_to_4": 0.034
+  },
+  {
+   "question": "User is inquiring about setting up the website to require an account for placing orders.",
+   "rank": 1,
+   "top_score": 0.697,
+   "top_title": "Requiring Customers to Sign Up Before Making Purchases",
+   "score_gap_1_to_4": 0.041
+  },
+  {
+   "question": "The user is inquiring about connecting Google Analytics 4 with their Wix site.",
+   "rank": null,
+   "top_score": 0.739,
+   "top_title": "Preparing Your Wix Site for GDPR",
+   "score_gap_1_to_4": 0.022
+  },
+  {
+   "question": "How can I add delivery information to my product page?",
+   "rank": 4,
+   "top_score": 0.739,
+   "top_title": "Wix Bookings: Adding and Customizing a Cart",
+   "score_gap_1_to_4": 0.03
+  },
+  {
+   "question": "I'm a sole trader in the UK. What account type is best for me?",
+   "rank": 1,
+   "top_score": 0.685,
+   "top_title": "Wix Payments Verification Process",
+   "score_gap_1_to_4": 0.092
+  },
+  {
+   "question": "Im troubleshooting why my automated email isnt being sent after a form submission. Ive confirmed that Ive checked the automation statistics.",
+   "rank": 1,
+   "top_score": 0.815,
+   "top_title": "Wix Automations: Troubleshooting Wix Automations",
+   "score_gap_1_to_4": 0.068
+  },
+  {
+   "question": "My website isnt showing up on Google. I checked if its indexed and nothing showed up. I need help with allowing search engines to index my site and submitting my sitemap to Google.",
+   "rank": 1,
+   "top_score": 0.813,
+   "top_title": "Site or Pages Not Appearing in Search Engine Results",
+   "score_gap_1_to_4": 0.082
+  },
+  {
+   "question": "I need to know how to reinstall the blog app to improve the loading issue on Wix.",
+   "rank": 1,
+   "top_score": 0.786,
+   "top_title": "Wix Blog: Adding and Setting Up Your Blog",
+   "score_gap_1_to_4": 0.069
+  },
+  {
+   "question": "I need help with switching my websites template to a new design.",
+   "rank": 1,
+   "top_score": 0.845,
+   "top_title": "Switching Your Site Template",
+   "score_gap_1_to_4": 0.134
+  },
+  {
+   "question": "I'm trying to copy a gallery page with pictures from one Wix site to another using the Wix Editor. The paste option appears, but the images do not transfer, and I do not get an option to upload the images.",
+   "rank": 1,
+   "top_score": 0.831,
+   "top_title": "Wix Editor: Copying and Pasting Elements and Pages to Another Site",
+   "score_gap_1_to_4": 0.019
+  },
+  {
+   "question": "Potential clients are unable to book a tour on my website due to the current plan limitations. I received an email stating that I need to upgrade to a Wix Business & eCommerce Premium Plan to enable bookings.",
+   "rank": 1,
+   "top_score": 0.806,
+   "top_title": "Wix Bookings: Upgrading Your Site",
+   "score_gap_1_to_4": 0.052
+  },
+  {
+   "question": "Im trying to connect my domain to the correct website on Wix. The domain is already added to my Wix account but for some reason, its attached to another website.",
+   "rank": 2,
+   "top_score": 0.88,
+   "top_title": "Error Message: 'This Domain Is Associated with Another Wix account'",
+   "score_gap_1_to_4": 0.07
+  },
+  {
+   "question": "Im having trouble getting my dynamic list page to show items alphabetically on the published site, even though I have set up the sort conditions in the dataset settings.",
+   "rank": 1,
+   "top_score": 0.77,
+   "top_title": "CMS: About Filtering and Sorting Live Site Content with Datasets",
+   "score_gap_1_to_4": 0.016
+  },
+  {
+   "question": "What are the collection limits in Wix Store?",
+   "rank": 1,
+   "top_score": 0.837,
+   "top_title": "Wix Stores: Limits & Recommended Guidelines",
+   "score_gap_1_to_4": 0.086
+  },
+  {
+   "question": "I need to temporarily remove the quick action button from the mobile view as I have not set it up yet.",
+   "rank": 1,
+   "top_score": 0.744,
+   "top_title": "Wix Editor: Managing Your Quick Action Bar",
+   "score_gap_1_to_4": 0.103
+  },
+  {
+   "question": "I would like to know how to customize the text in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)",
+   "rank": 1,
+   "top_score": 0.861,
+   "top_title": "Wix Bookings: Managing Your Outbound Client Emails",
+   "score_gap_1_to_4": 0.055
+  },
+  {
+   "question": "I want to change the preview picture that shows when using my URL.",
+   "rank": 1,
+   "top_score": 0.725,
+   "top_title": "Wix Editor: Changing Your Og:Image",
+   "score_gap_1_to_4": 0.023
+  },
+  {
+   "question": "Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but my site isn’t showing up in Google searches, even for specific queries, and I’ve checked that it’s indexed and can be crawled. Any ideas on what to do?\n",
+   "rank": 1,
+   "top_score": 0.779,
+   "top_title": "Site or Pages Not Appearing in Search Engine Results",
+   "score_gap_1_to_4": 0.058
+  },
+  {
+   "question": "User is inquiring about adding more menu titles to show in the header on their website.",
+   "rank": 1,
+   "top_score": 0.731,
+   "top_title": "Wix Editor: Adding and Setting Up Advanced Menus",
+   "score_gap_1_to_4": 0.034
+  },
+  {
+   "question": "I need help putting an anchor on a page using the Wix Editor.",
+   "rank": 1,
+   "top_score": 0.822,
+   "top_title": "Wix Editor: Adding, Renaming and Deleting an Anchor",
+   "score_gap_1_to_4": 0.05
+  },
+  {
+   "question": "How can I add a personalized name to my automated emails? I was advised to use dynamic values for this.",
+   "rank": 1,
+   "top_score": 0.806,
+   "top_title": "Email Marketing: Using Personalized Content in Your Campaigns",
+   "score_gap_1_to_4": 0.056
+  },
+  {
+   "question": "The user is inquiring about how the billing works with Google Ads.",
+   "rank": 1,
+   "top_score": 0.694,
+   "top_title": "Google Ads with Wix: FAQs About Your Monthly Subscription, Daily Spend, and Ad Credits",
+   "score_gap_1_to_4": 0.01
+  },
+  {
+   "question": "I would like to know how to sell products on my site",
+   "rank": 2,
+   "top_score": 0.734,
+   "top_title": "Wix Stores: Adding and Setting Up Google Merchant Solutions",
+   "score_gap_1_to_4": 0.029
+  }
+ ],
+ "rules": [
+  {
+   "question": "Im encountering an error with Wix Payments regarding region or currency.",
+   "rule": "no rule",
+   "words": 81,
+   "bullet_lines": 2,
+   "cited": [
+    2,
+    4
+   ],
+   "cited_titles": [
+    "Connecting Ziina as a Payment Provider",
+    "Connecting airpay as a Payment Provider"
+   ],
+   "cites_correct_article": false,
+   "word_overlap": 0.75,
+   "seconds": 19.9,
+   "answer": "If your customers are experiencing payment failures related to region or currency issues, you can troubleshoot them by following these steps:\n\n- Ensure that your site's currency matches the currency used in your Wix Payments account. You can change this setting through your Wix account settings.\n- If your current payment provider does not support your desired currency, Wix offers alternative payment providers which you can switch to.\n\nFor more detailed information on connecting a payment provider and managing payouts, refer to [2] and [4]."
+  },
+  {
+   "question": "Im encountering an error with Wix Payments regarding region or currency.",
+   "rule": "bullets",
+   "words": 101,
+   "bullet_lines": 0,
+   "cited": [
+    2
+   ],
+   "cited_titles": [
+    "Connecting Ziina as a Payment Provider"
+   ],
+   "cites_correct_article": false,
+   "word_overlap": 0.67,
+   "seconds": 23.7,
+   "answer": "[2]\nIt seems that your payment provider might not support the desired currency in your current setting. To resolve this issue, ensure that the currency used in your payment provider account matches the currency set in your Wix site. If needed, contact your payment provider to change the currency in their account to match your Wix site's settings.\n\nAdditionally, if you're facing issues with region or country support, it might be due to a lack of integration for certain regions by your current payment provider. In this case, consider changing your payment provider to one that supports the desired region and currency."
+  },
+  {
+   "question": "Im encountering an error with Wix Payments regarding region or currency.",
+   "rule": "short",
+   "words": 13,
+   "bullet_lines": 0,
+   "cited": [
+    2
+   ],
+   "cited_titles": [
+    "Connecting Ziina as a Payment Provider"
+   ],
+   "cites_correct_article": false,
+   "word_overlap": 0.73,
+   "seconds": 6.9,
+   "answer": "Check your payment provider's currency matches your site’s. Contact them if needed. [2]"
+  },
+  {
+   "question": "Im having trouble finding the payments section in my Wix dashboard to refund a recurring payment made through Wix Payments.",
+   "rule": "no rule",
+   "words": 69,
+   "bullet_lines": 0,
+   "cited": [
+    3
+   ],
+   "cited_titles": [
+    "Wix Payments: Refunding Customers"
+   ],
+   "cites_correct_article": true,
+   "word_overlap": 0.79,
+   "seconds": 37.9,
+   "answer": "You can find your payments section in your Wix dashboard by navigating to \"Payments\" under your site's main menu. For refunds of recurring payments made through Wix Payments, you would follow similar steps as for non-recurring payments but ensure that the payment provider supports refunds for recurring payments. If it doesn't support refunds directly through Wix, you'll need to contact your payment provider directly to issue a refund. [3]"
+  },
+  {
+   "question": "Im having trouble finding the payments section in my Wix dashboard to refund a recurring payment made through Wix Payments.",
+   "rule": "bullets",
+   "words": 119,
+   "bullet_lines": 8,
+   "cited": [
+    3
+   ],
+   "cited_titles": [
+    "Wix Payments: Refunding Customers"
+   ],
+   "cites_correct_article": true,
+   "word_overlap": 0.92,
+   "seconds": 30.5,
+   "answer": "To find the payments section in your Wix dashboard for refunding a recurring payment made through Wix Payments, follow these steps:\n\n[3]\n- Go to Payments in your site's dashboard.\n- Click on the payment to refund. \n- Click Refund.\n\nIf you are using the Wix app:\n- Go to Payments in the Wix app.\n- Tap on the payment to refund.\n- Tap Refund.\n- (Optional) Tap the Note icon  to add a note of the details of this refund and tap Save.\n- Enter the amount to refund, and tap Issue Refund. Tap Issue Refund to confirm.\n\nPlease ensure that your payment provider supports refunds through Wix Payments for recurring payments. If not, you will need to contact your payment provider directly to issue the refund."
+  },
+  {
+   "question": "Im having trouble finding the payments section in my Wix dashboard to refund a recurring payment made through Wix Payments.",
+   "rule": "short",
+   "words": 15,
+   "bullet_lines": 0,
+   "cited": [
+    1
+   ],
+   "cited_titles": [
+    "Refunding Your Customers with Third Party Payment Providers"
+   ],
+   "cites_correct_article": false,
+   "word_overlap": 0.75,
+   "seconds": 8.7,
+   "answer": "Check your site's dashboard for \"Payments\" section. If not found, try using the Wix app. [1]"
+  },
+  {
+   "question": "I want to completely remove the login bar and anything associated with it from my site.",
+   "rule": "no rule",
+   "words": 76,
+   "bullet_lines": 0,
+   "cited": [
+    1
+   ],
+   "cited_titles": [
+    "Site Members: Deleting Your Members Area"
+   ],
+   "cites_correct_article": true,
+   "word_overlap": 0.88,
+   "seconds": 25.1,
+   "answer": "To remove the login bar and everything associated with it in your site, you need to delete the Members Area. Here’s how you can do it:\n\n[1] Click Pages & Menu on the left side of the editor.\nHover over Members Area and click the Actions icon.\nClick Delete Member's Area.\nConfirm by clicking Delete.\n\nDeleting this area will remove all member pages including default ones like My Account, My Orders, and any custom pages you've created."
+  },
+  {
+   "question": "I want to completely remove the login bar and anything associated with it from my site.",
+   "rule": "bullets",
+   "words": 70,
+   "bullet_lines": 10,
+   "cited": [
+    1
+   ],
+   "cited_titles": [
+    "Site Members: Deleting Your Members Area"
+   ],
+   "cites_correct_article": true,
+   "word_overlap": 0.9,
+   "seconds": 19.3,
+   "answer": "[1]\nTo delete the login bar and any related elements of the Members Area, follow these steps:\n\n- In Wix Editor:\n  - Click Pages & Menu on the left side.\n  - Hover over Members Area and click the Actions icon.\n  - Select Delete Member's Area.\n  - Confirm by clicking Delete.\n\n- Alternatively in Studio Editor:\n  - Click Pages on the left side.\n  - Hover over Members Area and click More Actions icon.\n  - Select Delete Member's Area.\n  - Confirm by clicking Delete."
+  },
+  {
+   "question": "I want to completely remove the login bar and anything associated with it from my site.",
+   "rule": "short",
+   "words": 21,
+   "bullet_lines": 0,
+   "cited": [
+    1
+   ],
+   "cited_titles": [
+    "Site Members: Deleting Your Members Area"
+   ],
+   "cites_correct_article": true,
+   "word_overlap": 0.88,
+   "seconds": 8.3,
+   "answer": "[1] To delete the login bar, click Pages & Menu, hover over Members Area, then select More Actions > Delete Member's Area and confirm."
+  }
+ ]
+}

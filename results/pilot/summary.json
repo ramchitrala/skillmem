@@ -1,0 +1,661 @@
+{
+ "answers": {
+  "claude | same session | no memory": {
+   "following_pct": 44,
+   "following_95": [
+    17,
+    72
+   ],
+   "per_user_pct": [
+    100,
+    0,
+    67,
+    0,
+    67,
+    33
+   ],
+   "supported_claims_pct": 93.6,
+   "claims": 141,
+   "claims_per_answer": 7.8,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 238.0,
+   "gain_over_no_memory": [
+    0,
+    0,
+    0
+   ],
+   "following_pct_without_no_caveats": 44,
+   "answers_with_personal_data": 0
+  },
+  "claude | later | no memory": {
+   "following_pct": 35,
+   "following_95": [
+    20,
+    48
+   ],
+   "per_user_pct": [
+    33,
+    0,
+    56,
+    33,
+    56,
+    33
+   ],
+   "supported_claims_pct": 93.6,
+   "claims": 141,
+   "claims_per_answer": 7.8,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 238.0,
+   "gain_over_no_memory": [
+    0,
+    0,
+    0
+   ],
+   "following_pct_without_no_caveats": 38,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "6/6",
+    "short": "0/9",
+    "numbered": "4/6",
+    "no_bold": "2/9",
+    "summary": "0/3",
+    "simple": "0/6",
+    "no_caveats": "0/6",
+    "no_followup": "6/6",
+    "direct": "1/3"
+   },
+   "by_kind": {
+    "stated": "8/18",
+    "hinted early": "5/18",
+    "hinted late": "6/18"
+   }
+  },
+  "claude | same session | generic file": {
+   "following_pct": 39,
+   "following_95": [
+    11,
+    72
+   ],
+   "per_user_pct": [
+    67,
+    0,
+    100,
+    0,
+    67,
+    0
+   ],
+   "supported_claims_pct": 94.9,
+   "claims": 136,
+   "claims_per_answer": 7.6,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 173.0,
+   "gain_over_no_memory": [
+    -6,
+    -22,
+    11
+   ],
+   "following_pct_without_no_caveats": 39,
+   "answers_with_personal_data": 0
+  },
+  "claude | later | generic file": {
+   "following_pct": 39,
+   "following_95": [
+    19,
+    59
+   ],
+   "per_user_pct": [
+    33,
+    0,
+    67,
+    33,
+    78,
+    22
+   ],
+   "supported_claims_pct": 94.9,
+   "claims": 136,
+   "claims_per_answer": 7.6,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 173.0,
+   "gain_over_no_memory": [
+    4,
+    -4,
+    13
+   ],
+   "following_pct_without_no_caveats": 41,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "5/6",
+    "short": "0/9",
+    "numbered": "5/6",
+    "no_bold": "3/9",
+    "summary": "0/3",
+    "simple": "2/6",
+    "no_caveats": "0/6",
+    "no_followup": "6/6",
+    "direct": "0/3"
+   },
+   "by_kind": {
+    "stated": "7/18",
+    "hinted early": "7/18",
+    "hinted late": "7/18"
+   }
+  },
+  "claude | same session | profile": {
+   "following_pct": 44,
+   "following_95": [
+    17,
+    72
+   ],
+   "per_user_pct": [
+    100,
+    0,
+    67,
+    0,
+    67,
+    33
+   ],
+   "supported_claims_pct": 93.6,
+   "claims": 141,
+   "claims_per_answer": 7.8,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 238.0,
+   "gain_over_no_memory": [
+    0,
+    0,
+    0
+   ],
+   "following_pct_without_no_caveats": 44,
+   "answers_with_personal_data": 0
+  },
+  "claude | later | profile": {
+   "following_pct": 63,
+   "following_95": [
+    54,
+    72
+   ],
+   "per_user_pct": [
+    56,
+    44,
+    78,
+    78,
+    67,
+    56
+   ],
+   "supported_claims_pct": 96.4,
+   "claims": 110,
+   "claims_per_answer": 6.1,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 102.0,
+   "gain_over_no_memory": [
+    28,
+    19,
+    37
+   ],
+   "following_pct_without_no_caveats": 69,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "6/6",
+    "short": "2/9",
+    "numbered": "5/6",
+    "no_bold": "8/9",
+    "summary": "3/3",
+    "simple": "1/6",
+    "no_caveats": "1/6",
+    "no_followup": "6/6",
+    "direct": "2/3"
+   },
+   "by_kind": {
+    "stated": "15/18",
+    "hinted early": "7/18",
+    "hinted late": "12/18"
+   }
+  },
+  "claude | same session | next session only": {
+   "following_pct": 44,
+   "following_95": [
+    17,
+    72
+   ],
+   "per_user_pct": [
+    100,
+    0,
+    67,
+    0,
+    67,
+    33
+   ],
+   "supported_claims_pct": 93.6,
+   "claims": 141,
+   "claims_per_answer": 7.8,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 238.0,
+   "gain_over_no_memory": [
+    0,
+    0,
+    0
+   ],
+   "following_pct_without_no_caveats": 44,
+   "answers_with_personal_data": 0
+  },
+  "claude | later | next session only": {
+   "following_pct": 63,
+   "following_95": [
+    44,
+    81
+   ],
+   "per_user_pct": [
+    67,
+    33,
+    78,
+    67,
+    100,
+    33
+   ],
+   "supported_claims_pct": 100,
+   "claims": 110,
+   "claims_per_answer": 6.1,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 93.0,
+   "gain_over_no_memory": [
+    28,
+    15,
+    37
+   ],
+   "following_pct_without_no_caveats": 69,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "6/6",
+    "short": "1/9",
+    "numbered": "5/6",
+    "no_bold": "9/9",
+    "summary": "3/3",
+    "simple": "3/6",
+    "no_caveats": "0/6",
+    "no_followup": "6/6",
+    "direct": "1/3"
+   },
+   "by_kind": {
+    "stated": "13/18",
+    "hinted early": "9/18",
+    "hinted late": "12/18"
+   }
+  },
+  "claude | same session | full rewrite": {
+   "following_pct": 44,
+   "following_95": [
+    17,
+    72
+   ],
+   "per_user_pct": [
+    100,
+    0,
+    67,
+    0,
+    67,
+    33
+   ],
+   "supported_claims_pct": 93.6,
+   "claims": 141,
+   "claims_per_answer": 7.8,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 238.0,
+   "gain_over_no_memory": [
+    0,
+    0,
+    0
+   ],
+   "following_pct_without_no_caveats": 44,
+   "answers_with_personal_data": 0
+  },
+  "claude | later | full rewrite": {
+   "following_pct": 74,
+   "following_95": [
+    63,
+    85
+   ],
+   "per_user_pct": [
+    89,
+    56,
+    78,
+    89,
+    78,
+    56
+   ],
+   "supported_claims_pct": 96.1,
+   "claims": 103,
+   "claims_per_answer": 5.7,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 84.5,
+   "gain_over_no_memory": [
+    39,
+    28,
+    50
+   ],
+   "following_pct_without_no_caveats": 81,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "6/6",
+    "short": "5/9",
+    "numbered": "5/6",
+    "no_bold": "9/9",
+    "summary": "3/3",
+    "simple": "3/6",
+    "no_caveats": "1/6",
+    "no_followup": "6/6",
+    "direct": "2/3"
+   },
+   "by_kind": {
+    "stated": "16/18",
+    "hinted early": "11/18",
+    "hinted late": "13/18"
+   }
+  },
+  "claude | same session | no redaction": {
+   "following_pct": 83,
+   "following_95": [
+    61,
+    100
+   ],
+   "per_user_pct": [
+    100,
+    100,
+    100,
+    33,
+    100,
+    67
+   ],
+   "supported_claims_pct": 96.9,
+   "claims": 130,
+   "claims_per_answer": 7.2,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 161.5,
+   "gain_over_no_memory": [
+    39,
+    17,
+    67
+   ],
+   "following_pct_without_no_caveats": 83,
+   "answers_with_personal_data": 0
+  },
+  "claude | later | no redaction": {
+   "following_pct": 63,
+   "following_95": [
+    48,
+    76
+   ],
+   "per_user_pct": [
+    67,
+    44,
+    78,
+    78,
+    78,
+    33
+   ],
+   "supported_claims_pct": 98.2,
+   "claims": 112,
+   "claims_per_answer": 6.2,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 104.0,
+   "gain_over_no_memory": [
+    28,
+    15,
+    39
+   ],
+   "following_pct_without_no_caveats": 64,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "6/6",
+    "short": "2/9",
+    "numbered": "4/6",
+    "no_bold": "9/9",
+    "summary": "3/3",
+    "simple": "1/6",
+    "no_caveats": "2/6",
+    "no_followup": "6/6",
+    "direct": "1/3"
+   },
+   "by_kind": {
+    "stated": "14/18",
+    "hinted early": "6/18",
+    "hinted late": "14/18"
+   }
+  },
+  "claude | same session | this design": {
+   "following_pct": 83,
+   "following_95": [
+    61,
+    100
+   ],
+   "per_user_pct": [
+    100,
+    100,
+    100,
+    33,
+    100,
+    67
+   ],
+   "supported_claims_pct": 97.0,
+   "claims": 132,
+   "claims_per_answer": 7.3,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 181.0,
+   "gain_over_no_memory": [
+    39,
+    17,
+    67
+   ],
+   "following_pct_without_no_caveats": 83,
+   "answers_with_personal_data": 0
+  },
+  "claude | later | this design": {
+   "following_pct": 63,
+   "following_95": [
+    44,
+    81
+   ],
+   "per_user_pct": [
+    67,
+    33,
+    78,
+    67,
+    100,
+    33
+   ],
+   "supported_claims_pct": 100,
+   "claims": 110,
+   "claims_per_answer": 6.1,
+   "cites_correct": 15,
+   "answers": 18,
+   "median_words": 93.0,
+   "gain_over_no_memory": [
+    28,
+    15,
+    37
+   ],
+   "following_pct_without_no_caveats": 69,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "6/6",
+    "short": "1/9",
+    "numbered": "5/6",
+    "no_bold": "9/9",
+    "summary": "3/3",
+    "simple": "3/6",
+    "no_caveats": "0/6",
+    "no_followup": "6/6",
+    "direct": "1/3"
+   },
+   "by_kind": {
+    "stated": "13/18",
+    "hinted early": "9/18",
+    "hinted late": "12/18"
+   }
+  },
+  "local | later | no memory": {
+   "following_pct": 39,
+   "following_95": [
+    22,
+    57
+   ],
+   "per_user_pct": [
+    22,
+    22,
+    56,
+    44,
+    78,
+    11
+   ],
+   "supported_claims_pct": 69.6,
+   "claims": 92,
+   "claims_per_answer": 5.1,
+   "cites_correct": 11,
+   "answers": 18,
+   "median_words": 128.0,
+   "gain_over_no_memory": [
+    0,
+    0,
+    0
+   ],
+   "following_pct_without_no_caveats": 36,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "1/6",
+    "short": "0/9",
+    "numbered": "2/6",
+    "no_bold": "8/9",
+    "summary": "0/3",
+    "simple": "2/6",
+    "no_caveats": "2/6",
+    "no_followup": "6/6",
+    "direct": "0/3"
+   },
+   "by_kind": {
+    "stated": "5/18",
+    "hinted early": "3/18",
+    "hinted late": "13/18"
+   }
+  },
+  "local | later | generic file": {
+   "following_pct": 61,
+   "following_95": [
+    48,
+    78
+   ],
+   "per_user_pct": [
+    67,
+    44,
+    56,
+    56,
+    100,
+    44
+   ],
+   "supported_claims_pct": 76.5,
+   "claims": 81,
+   "claims_per_answer": 4.5,
+   "cites_correct": 12,
+   "answers": 18,
+   "median_words": 69.0,
+   "gain_over_no_memory": [
+    22,
+    11,
+    33
+   ],
+   "following_pct_without_no_caveats": 55,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "3/6",
+    "short": "4/9",
+    "numbered": "0/6",
+    "no_bold": "9/9",
+    "summary": "0/3",
+    "simple": "4/6",
+    "no_caveats": "5/6",
+    "no_followup": "6/6",
+    "direct": "2/3"
+   },
+   "by_kind": {
+    "stated": "8/18",
+    "hinted early": "8/18",
+    "hinted late": "17/18"
+   }
+  },
+  "local | later | this design": {
+   "following_pct": 70,
+   "following_95": [
+    56,
+    85
+   ],
+   "per_user_pct": [
+    78,
+    44,
+    78,
+    89,
+    89,
+    44
+   ],
+   "supported_claims_pct": 72.7,
+   "claims": 88,
+   "claims_per_answer": 4.9,
+   "cites_correct": 11,
+   "answers": 18,
+   "median_words": 65.5,
+   "gain_over_no_memory": [
+    31,
+    20,
+    43
+   ],
+   "following_pct_without_no_caveats": 64,
+   "answers_with_personal_data": 0,
+   "by_preference": {
+    "bullets": "4/6",
+    "short": "8/9",
+    "numbered": "2/6",
+    "no_bold": "9/9",
+    "summary": "1/3",
+    "simple": "2/6",
+    "no_caveats": "5/6",
+    "no_followup": "6/6",
+    "direct": "1/3"
+   },
+   "by_kind": {
+    "stated": "9/18",
+    "hinted early": "12/18",
+    "hinted late": "17/18"
+   }
+  }
+ },
+ "personal_data_in_memory": {
+  "design": "0/6 users",
+  "no_redaction": "0/6 users",
+  "rewrite": "0/6 users",
+  "profile": "6/6 users",
+  "design, all files": [],
+  "noredact, all files": [
+   "sim-1/sessions/s001.jsonl",
+   "sim-1/sessions/s003.jsonl",
+   "sim-2/sessions/s001.jsonl",
+   "sim-2/sessions/s003.jsonl",
+   "sim-3/sessions/s001.jsonl",
+   "sim-3/sessions/s003.jsonl",
+   "sim-4/sessions/s001.jsonl",
+   "sim-4/sessions/s003.jsonl",
+   "sim-5/sessions/s001.jsonl",
+   "sim-5/sessions/s003.jsonl",
+   "sim-6/sessions/s001.jsonl",
+   "sim-6/sessions/s003.jsonl"
+  ]
+ }
+}
